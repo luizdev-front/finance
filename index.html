@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finanças para Atletas</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #fff;
+}
+
+/* HERO */
+header {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  background: linear-gradient(90deg, #22c55e, #4ade80);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #cbd5f5;
+}
+
+.cta-btn {
+  margin-top: 30px;
+  padding: 16px 28px;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(34,197,94,0.6);
+}
+
+/* SECTIONS */
+.section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.section p {
+  color: #cbd5f5;
+}
+
+/* CARDS */
+.benefits {
+  display: grid;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  padding: 25px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(34,197,94,0.1);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+/* FORM */
+.form-box {
+  margin-top: 30px;
+}
+
+input {
+  width: 100%;
+  max-width: 400px;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+#msg {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+/* RESPONSIVO */
+@media(min-width: 768px){
+  .benefits {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  h1 {
+    font-size: 3.5rem;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Domine seu dinheiro como domina o jogo</h1>
+  <p class="subtitle">
+    Estratégias financeiras para atletas que querem crescer, investir e nunca mais ficar no aperto.
+  </p>
+
+  <button class="cta-btn" onclick="scrollToForm()">
+    Agendar Consultoria
+  </button>
+</header>
+
+<section class="section">
+  <h2>⚠️ A realidade</h2>
+  <p>
+    A maioria dos atletas ganha dinheiro… mas não constrói patrimônio.  
+    Sem estratégia, o dinheiro desaparece — e o futuro fica incerto.
+  </p>
+</section>
+
+<section class="section">
+  <h2>🚀 O que você vai conquistar</h2>
+
+  <div class="benefits">
+    <div class="card">
+      <h3>💸 Organização total</h3>
+      <p>Controle seu dinheiro e elimine gastos invisíveis.</p>
+    </div>
+
+<div class="card">
+  <h3>📈 Investimento estratégico</h3>
+  <p>Faça seu dinheiro crescer mesmo parado.</p>
+</div>
+
+<div class="card">
+  <h3>💼 Mais fontes de renda</h3>
+  <p>Ganhe dinheiro além do esporte.</p>
+</div>
+<div class="card">
+  <h3>💼 Mais Direcionamento</h3>
+  <p>Com direção você evolui financeiramente.</p>
+</div>
+<div class="card">
+  <h3>💼 Potencial de Crescimento</h3>
+  <p>Maximize seu potencial financeiro com estratégias certeiras.</p>
+</div>
+<div class="card">
+  <h3>💼Independencia financeira</h3>
+  <p>Alcance a liberdade financeira e controle seu futuro.</p>
+</div>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2>🔥 Para quem é</h2>
+  <p>
+    ✔ Atletas que querem estabilidade financeira<br>
+    ✔ Quem ganha e não consegue guardar<br>
+    ✔ Quem quer investir sem complicação
+  </p>
+</section>
+
+<section class="section" id="form">
+  <h2>📅 Comece agora</h2>
+  <p>Preencha e dê o primeiro passo:</p>
+
+  <div class="form-box">
+    <input type="text" id="name" placeholder="Seu nome">
+    <input type="email" id="email" placeholder="Seu email">
+
+```
+<button class="cta-btn" onclick="submitForm()">
+  Quero evoluir financeiramente
+</button>
+
+<p id="msg"></p>
+```
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Estratégia Financeira para Atletas
+</footer>
+
+<script>
+function scrollToForm() {
+  document.getElementById("form").scrollIntoView({ behavior: "smooth" });
+}
+
+function submitForm() {
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const msg = document.getElementById("msg");
+
+  if (name === "" || email === "") {
+    msg.innerText = "Preencha todos os campos.";
+    msg.style.color = "red";
+    return;
+  }
+
+  // 🔹 SEU NÚMERO (formato internacional, sem espaços)
+  const phone = "5513999999999"; // <-- TROQUE PELO SEU
+
+  // 🔹 Mensagem que vai pro WhatsApp
+  const text = `Olá, me chamo ${name}. Tenho interesse na consultoria financeira para atletas.%0AEmail: ${email}`;
+
+  // 🔹 Link do WhatsApp
+  const url = `https://wa.me/${phone}?text=${text}`;
+
+  // 🔹 Abre o WhatsApp
+  window.open(url, "_blank");
+
+  msg.innerText = "Redirecionando para o WhatsApp...";
+  msg.style.color = "#22c55e";
+}
+</script>
+
+</body>
+</html>
